@@ -9,10 +9,10 @@
   <a href="https://vencord.dev/">
     <img src="https://img.shields.io/badge/runs_on-Vencord-7c81f2?style=for-the-badge&labelColor=0a0b14&logo=discord&logoColor=white" alt="Vencord">
   </a>
-  <img src="https://img.shields.io/badge/themes-16-7c81f2?style=for-the-badge&labelColor=0a0b14" alt="16 themes">
+  <img src="https://img.shields.io/badge/themes-22-7c81f2?style=for-the-badge&labelColor=0a0b14" alt="16 themes">
 </p>
 
-<p align="center"><i><b>16 Discord themes.</b> Avatars spin when you hover them.<br>That's the whole pitch.</i></p>
+<p align="center"><i><b>22 Discord themes.</b> Avatars spin when you hover them.<br>That's the whole pitch.</i></p>
 
 ---
 
@@ -68,14 +68,14 @@ All themes back to back. No edits.
 
 ## Install
 
-1. **Grab the zip** — [download all 16 themes](https://github.com/Chimthuwu/DIKORD-THEMES/archive/refs/heads/main.zip)
+1. **Grab the zip** — [download all 22 themes](https://github.com/Chimthuwu/DIKORD-THEMES/archive/refs/heads/main.zip)
 2. **Drop the `.css`** you want into your Vencord/Equicord `themes` folder
    - Vencord → Settings → Themes → *Open Themes Folder*
 3. **Flip it on.** Spin stuff. 🍆💦
 
 <p align="center">
   <a href="https://github.com/Chimthuwu/DIKORD-THEMES/archive/refs/heads/main.zip">
-    <img src="https://img.shields.io/badge/⬇️_GET_ALL_16-7c81f2?style=for-the-badge&labelColor=0a0b14" alt="Download All">
+    <img src="https://img.shields.io/badge/⬇️_GET_ALL_22-7c81f2?style=for-the-badge&labelColor=0a0b14" alt="Download All">
   </a>
 </p>
 
@@ -108,9 +108,28 @@ All themes back to back. No edits.
   <tr><td><b>Frozen</b></td><td><code>DIKORD-Frozen.css</code></td></tr>
   <tr><td><b>NITRO</b></td><td><code>DIKORD-NITRO.theme.css</code></td></tr>
   <tr><td><b>DELUXE</b></td><td><code>DIKORD DELUXE.theme.css</code></td></tr>
+  <tr><td><b>Bloodmoon</b></td><td><code>DIKORD-Bloodmoon.theme.css</code></td></tr>
+  <tr><td><b>Radioactive</b></td><td><code>DIKORD-Radioactive.theme.css</code></td></tr>
+  <tr><td><b>Afterburn</b></td><td><code>DIKORD-Afterburn.theme.css</code></td></tr>
+  <tr><td><b>Arctic Glass</b></td><td><code>DIKORD-Arctic-Glass.theme.css</code></td></tr>
+  <tr><td><b>Ultraviolet</b></td><td><code>DIKORD-Ultraviolet.theme.css</code></td></tr>
+  <tr><td><b>Stealth</b></td><td><code>DIKORD-Stealth.theme.css</code></td></tr>
 </table>
 
 Every theme includes **spin-on-hover** server icons. New theme loads in instantly. No restart.
+
+### New in this collection
+
+| Theme | Palette |
+|---|---|
+| Bloodmoon | Charcoal / crimson / cherry |
+| Radioactive | Black / toxic green / acid lime |
+| Afterburn | Industrial charcoal / amber / orange |
+| Arctic Glass | Midnight / glacier blue / silver |
+| Ultraviolet | Deep violet / magenta |
+| Stealth | Near-black / graphite / silver |
+
+All six additions retain the DIKORD V2 interaction style and include a reduced-motion fallback.
 
 ---
 
